@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: mjun0812/github-metrics@latest
+      - uses: mjun0812/github-metrics@v6
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           
