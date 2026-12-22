@@ -24,6 +24,7 @@ jobs:
           plugin_contributors: yes
           plugin_contributors_head: master
           plugin_contributors_ignored: github-actions[bot], dependabot[bot]
+          combined: yes
           plugin_gists: yes
           plugin_achievements: no
           plugin_notable: yes
